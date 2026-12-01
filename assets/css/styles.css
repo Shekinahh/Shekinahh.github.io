@@ -124,7 +124,7 @@
   .stat .lbl{font-size:.8rem;color:var(--ink-2);font-weight:600;margin-top:7px}
   .building{margin-top:44px}
   .building h3.sec{font-size:1.3rem;margin-bottom:16px}
-  .build-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .build-grid{display:grid;grid-template-columns:1fr;gap:16px}
   .build-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
   .build-card .bc-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
   .build-card h4{font-size:1.02rem;font-weight:800;margin:0}
