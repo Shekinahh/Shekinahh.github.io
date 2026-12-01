@@ -1,4 +1,4 @@
-# Shekina Noella — Portfolio
+# Shekina Noella, Portfolio
 
 Personal portfolio website for Shekina Noella, Software Engineer in Kigali, Rwanda.
 
@@ -6,12 +6,12 @@ Recovered on 2026-12-01 from the single-file `shekina-portfolio.html` on Shekina
 
 ## Structure
 
-- `index.html` — portfolio pages (home, about, services, portfolio, skills, certifications, contact)
-- `cv.html` — printable CV (use Print / Save as PDF)
-- `assets/css/styles.css` — all styles, light and dark themes
-- `assets/js/main.js` — theme toggle, page routing, project filters, contact message composer
-- `assets/img/profile.jpg` — profile photo
-- `assets/img/favicon.svg` — site icon
+- `index.html`, portfolio pages (home, about, services, portfolio, skills, certifications, contact)
+- `cv.html`, printable CV (use Print / Save as PDF)
+- `assets/css/styles.css`, all styles, light and dark themes
+- `assets/js/main.js`, theme toggle, page routing, project filters, contact message composer
+- `assets/img/profile.jpg`, profile photo
+- `assets/img/favicon.svg`, site icon
 
 ## Run locally
 

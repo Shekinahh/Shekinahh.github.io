@@ -2,7 +2,7 @@
   "use strict";
   var root = document.documentElement;
 
-  /* ---- Theme ---- */
+  /* Theme */
   function preferredTheme(){
     try{ return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"; }
     catch(e){ return "light"; }
@@ -14,7 +14,7 @@
   document.getElementById("themeBtn").addEventListener("click", toggleTheme);
   document.getElementById("themeBtnTop").addEventListener("click", toggleTheme);
 
-  /* ---- Toast ---- */
+  /* Toast */
   var toast = document.getElementById("toast"), toastTimer = null;
   function showToast(msg){
     toast.textContent = msg;
@@ -23,7 +23,7 @@
     toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 3200);
   }
 
-  /* ---- Mobile sidebar ---- */
+  /* Mobile sidebar */
   var sidebar = document.getElementById("sidebar"), scrim = document.getElementById("scrim");
   function closeSidebar(){ sidebar.classList.remove("open"); scrim.classList.remove("show"); }
   document.getElementById("menuBtn").addEventListener("click", function(){
@@ -31,7 +31,7 @@
   });
   scrim.addEventListener("click", closeSidebar);
 
-  /* ---- Page routing ---- */
+  /* Page routing */
   var navlinks = Array.prototype.slice.call(document.querySelectorAll(".navlink"));
   function goTo(page){
     navlinks.forEach(function(b){ b.classList.toggle("active", b.getAttribute("data-page") === page); });
@@ -48,7 +48,7 @@
   var startHash = (location.hash || "").replace("#","");
   if (["home","about","services","portfolio","skills","certifications","contact"].indexOf(startHash) > -1 && startHash !== "home") goTo(startHash);
 
-  /* ---- Skill bars ---- */
+  /* Skill bars */
   var barsDone = false;
   function animateBars(){
     if (barsDone) return; barsDone = true;
@@ -57,7 +57,7 @@
     }, 120);
   }
 
-  /* ---- Portfolio filter ---- */
+  /* Portfolio filter */
   var filterBtns = document.querySelectorAll(".filter-btn");
   var cards = document.querySelectorAll(".proj");
   filterBtns.forEach(function(btn){
@@ -72,7 +72,7 @@
     });
   });
 
-  /* ---- Contact form: compose + copy (nothing is sent from the page) ---- */
+  /* Contact form: compose + copy (nothing is sent from the page) */
   var form = document.getElementById("contactForm");
   form.addEventListener("submit", function(ev){
     ev.preventDefault();
@@ -80,14 +80,14 @@
     var topic = document.getElementById("cf-topic").value;
     var msg = document.getElementById("cf-msg").value.trim();
     if (!name || !msg){ showToast("Please add your name and a message first."); return; }
-    var text = "Hello Shekina,\n\n" + msg + "\n\n— " + name + "\nTopic: " + topic;
+    var text = "Hello Shekina,\n\n" + msg + "\n\nFrom: " + name + "\nTopic: " + topic;
     document.getElementById("composeText").textContent = text;
     document.getElementById("composeBox").classList.add("show");
-    showToast("Message prepared — copy it and send it from your email or WhatsApp.");
+    showToast("Message prepared, copy it and send it from your email or WhatsApp.");
   });
   document.getElementById("copyBtn").addEventListener("click", function(){
     var text = document.getElementById("composeText").textContent;
-    function done(){ showToast("Message copied — paste it into your email or WhatsApp."); }
+    function done(){ showToast("Message copied, paste it into your email or WhatsApp."); }
     if (navigator.clipboard && navigator.clipboard.writeText){
       navigator.clipboard.writeText(text).then(done, function(){ fallbackCopy(text); done(); });
     } else { fallbackCopy(text); done(); }

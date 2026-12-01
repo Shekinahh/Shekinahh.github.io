@@ -32,7 +32,7 @@
   img{max-width:100%;display:block}
   ::selection{background:var(--accent);color:#fff}
 
-  /* ---------- Layout ---------- */
+  /* Layout */
   .app{display:flex;min-height:100vh}
   .sidebar{position:fixed;inset:0 auto 0 0;width:var(--sidebar-w);background:var(--surface-2);border-right:1px solid var(--line);padding:26px 22px 20px;display:flex;flex-direction:column;gap:20px;overflow-y:auto;z-index:60}
   .main{flex:1;margin-left:var(--sidebar-w);min-width:0;display:flex;flex-direction:column}
@@ -43,7 +43,7 @@
   footer.site strong{color:var(--ink-2);letter-spacing:.06em}
   footer.site .f-role{color:var(--accent);font-weight:700;letter-spacing:.05em;margin-top:4px}
 
-  /* ---------- Sidebar ---------- */
+  /* Sidebar */
   .brand{display:flex;align-items:center;gap:12px}
   .monogram{width:48px;height:48px;flex:none;border-radius:14px;background:var(--accent);color:#FFF7F0;display:flex;align-items:center;justify-content:center;font-family:"DM Serif Display",serif;font-size:1.25rem;box-shadow:var(--shadow-sm)}
   .brand .b-name{font-weight:800;font-size:1.02rem;line-height:1.2}
@@ -79,7 +79,7 @@
   #menuBtn{display:none}
   .scrim{display:none}
 
-  /* ---------- Pages ---------- */
+  /* Pages */
   .page{display:none}
   .page.active{display:block;animation:pageIn .35s ease}
   @keyframes pageIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
@@ -89,7 +89,7 @@
   .page-head h2{font-size:clamp(2rem,4.4vw,2.9rem);margin:12px 0 10px}
   .page-head .lede{color:var(--ink-2);max-width:640px;font-size:1.02rem}
 
-  /* ---------- Hero ---------- */
+  /* Hero */
   .pill-open{display:inline-flex;align-items:center;gap:9px;background:var(--green-soft);color:var(--green);border:1px solid color-mix(in srgb,var(--green) 35%,transparent);font-size:.7rem;font-weight:800;letter-spacing:.13em;padding:8px 14px;border-radius:999px;text-transform:uppercase}
   .pill-open .dot{width:8px;height:8px;border-radius:50%;background:var(--green);animation:pulse 2s infinite}
   @keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--green) 45%,transparent)}70%{box-shadow:0 0 0 7px transparent}100%{box-shadow:0 0 0 0 transparent}}
@@ -133,7 +133,7 @@
   .status.build{background:var(--gold-soft);color:var(--gold)}
   .build-card p{font-size:.9rem;color:var(--ink-2);margin-top:9px}
 
-  /* ---------- About ---------- */
+  /* About */
   .about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:22px;align-items:start}
   .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
   .card h3{font-size:1.35rem;margin-bottom:14px}
@@ -154,7 +154,7 @@
   .tl-item p{color:var(--ink-2);font-size:.92rem;margin-top:6px}
   .sec-title{font-size:1.55rem;margin:38px 0 16px}
 
-  /* ---------- Services ---------- */
+  /* Services */
   .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
   .svc{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px;transition:border-color .18s,transform .18s}
   .svc:hover{border-color:var(--accent);transform:translateY(-3px)}
@@ -165,7 +165,7 @@
   .svc ul{margin:14px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:7px}
   .svc ul li{font-size:.72rem;font-weight:700;background:var(--bg-soft);border:1px solid var(--line);color:var(--ink-2);padding:5px 10px;border-radius:999px}
 
-  /* ---------- Portfolio ---------- */
+  /* Portfolio */
   .filters{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:22px}
   .filter-btn{border:1px solid var(--line-strong);background:var(--surface);color:var(--ink-2);border-radius:999px;padding:10px 20px;font-weight:800;font-size:.82rem;min-height:44px}
   .filter-btn:hover{border-color:var(--accent);color:var(--accent)}
@@ -184,7 +184,7 @@
   .tags{display:flex;flex-wrap:wrap;gap:7px}
   .tags span{font-size:.72rem;font-weight:700;background:var(--bg-soft);border:1px solid var(--line);color:var(--ink-2);padding:5px 10px;border-radius:999px}
 
-  /* ---------- Skills ---------- */
+  /* Skills */
   .skills-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
   .skill{margin-bottom:20px}
   .skill:last-child{margin-bottom:0}
@@ -195,7 +195,7 @@
   .tool-chips{display:flex;flex-wrap:wrap;gap:8px}
   .tool-chips span{font-size:.8rem;font-weight:700;background:var(--surface-2);border:1px solid var(--line);padding:8px 13px;border-radius:10px;color:var(--ink-2)}
 
-  /* ---------- Certifications ---------- */
+  /* Certifications */
   .cert-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
   .cert{display:flex;gap:16px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px;align-items:flex-start}
   .cert .ic{width:46px;height:46px;flex:none;border-radius:12px;background:var(--gold-soft);color:var(--gold);display:flex;align-items:center;justify-content:center}
@@ -205,7 +205,7 @@
   .cert p{font-size:.87rem;color:var(--ink-2);margin-top:6px}
   .cert .yr{margin-left:auto;flex:none;font-size:.72rem;font-weight:800;letter-spacing:.08em;color:var(--accent);background:var(--accent-soft);padding:5px 10px;border-radius:999px}
 
-  /* ---------- Contact ---------- */
+  /* Contact */
   .contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:20px;align-items:start}
   .c-item{display:flex;gap:14px;padding:15px 0;border-bottom:1px solid var(--line)}
   .c-item:last-child{border-bottom:none}
@@ -229,7 +229,7 @@
   .toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,80px);background:var(--charcoal);color:#FBF3EA;padding:13px 22px;border-radius:12px;font-weight:700;font-size:.9rem;box-shadow:var(--shadow);z-index:200;transition:transform .3s ease,opacity .3s ease,visibility .3s;max-width:90vw;text-align:center;opacity:0;visibility:hidden;pointer-events:none}
   .toast.show{transform:translate(-50%,0);opacity:1;visibility:visible}
 
-  /* ---------- Responsive ---------- */
+  /* Responsive */
   @media (max-width:1100px){
     .fb-1{left:-8px}.fb-2{right:-6px}
     .svc-grid{grid-template-columns:1fr 1fr}
