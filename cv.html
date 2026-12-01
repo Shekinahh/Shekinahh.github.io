@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Shekina Noella — Curriculum Vitae</title>
+<meta name="description" content="Curriculum Vitae of Shekina Noella, Software Engineer in Kigali, Rwanda." />
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+  :root{--bg:#FAF6F1;--surface:#fff;--ink:#211A15;--ink2:#57493D;--line:#E9DED2;--accent:#BC4B1F}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Manrope",system-ui,sans-serif;line-height:1.55}
+  .wrap{max-width:820px;margin:0 auto;padding:28px 20px 48px}
+  .bar{display:flex;gap:10px;justify-content:space-between;align-items:center;margin-bottom:18px}
+  .bar a{color:var(--accent);font-weight:700;text-decoration:none}
+  button{background:var(--accent);color:#fff;border:0;border-radius:10px;padding:10px 16px;font-weight:700;cursor:pointer;min-height:44px}
+  .sheet{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:38px 40px}
+  h1{font-family:"DM Serif Display",Georgia,serif;font-weight:400;font-size:2rem;margin:0 0 4px}
+  .role{color:var(--accent);font-weight:800;letter-spacing:.04em}
+  .meta{color:var(--ink2);font-size:.92rem;margin-top:6px}
+  .meta a{color:var(--accent);text-decoration:none}
+  h2{font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);border-bottom:1px solid var(--line);padding-bottom:6px;margin:26px 0 12px}
+  h3{margin:14px 0 2px;font-size:1rem}
+  .when{color:var(--ink2);font-size:.88rem;font-weight:600}
+  ul{margin:6px 0 0 18px;padding:0}
+  li{margin:3px 0}
+  p{margin:6px 0}
+  @media print{
+    body{background:#fff}
+    .bar{display:none}
+    .wrap{padding:0;max-width:none}
+    .sheet{border:0;border-radius:0;padding:0}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar">
+    <a href="index.html">← Back to portfolio</a>
+    <button onclick="window.print()">Print / Save as PDF</button>
+  </div>
+  <main class="sheet">
+    <h1>Shekina Noella</h1>
+    <div class="role">Software Engineer — Kigali, Rwanda</div>
+    <div class="meta">
+      <a href="https://www.linkedin.com/in/shekinah-noella-55a306272/">LinkedIn</a> ·
+      <a href="https://github.com/Shekinahh">GitHub</a> ·
+      Managing Director &amp; Co-founder, Global Impact Innovators
+    </div>
+
+    <h2>Summary</h2>
+    <p>Multidisciplinary software engineer with a background in Information Systems and Management, combining technical expertise with analytical thinking, research, communication and project coordination. Experience spans software development, AI-powered applications, data analysis, business systems, technical documentation and collaborative project management. Builds accessible, intelligent digital systems — investor reporting and renewable-energy asset systems, data tools covering 54 African countries, and a voice-first email system for visually impaired people.</p>
+
+    <h2>Education</h2>
+    <h3>BSc (Hons) Information Systems &amp; Management — First Class</h3>
+    <div class="when">University of Lay Adventists of Kigali (UNILAK), 2026 · GPA 3.75/4.0</div>
+
+    <h2>Experience</h2>
+    <h3>Software Developer — Fortis Green Renewables</h3>
+    <div class="when">June–August 2026</div>
+    <ul>
+      <li>Developed web applications and dashboards using SQL, Python, JavaScript and PHP.</li>
+      <li>Engineered a Python data pipeline synchronising World Bank APIs across 54 countries, generating financial-grade Excel workbooks.</li>
+      <li>Built an asset management platform with PostgreSQL and automatic local JSON fallback.</li>
+      <li>Built an asynchronous PHP financial engine automating capital distribution calculations.</li>
+      <li>Integrated Google Drive APIs and SheetJS for a centralised operational reports portal with in-browser workbook rendering.</li>
+    </ul>
+
+    <h3>Software Developer / UI/UX Designer — Ubwenge Lab Ltd.</h3>
+    <div class="when">February–May 2026</div>
+    <ul>
+      <li>Developed responsive, interactive components in React and Bootstrap with backend API integration.</li>
+      <li>Designed user-centred interfaces and prototypes for web and mobile applications.</li>
+    </ul>
+
+    <h3>IT Intern — IDA Technology</h3>
+    <div class="when">September 2025–March 2026</div>
+    <ul>
+      <li>Assisted with network configuration, troubleshooting, server maintenance and IT support.</li>
+    </ul>
+
+    <h3>Managing Director &amp; Co-founder — Global Impact Innovators</h3>
+    <div class="when">2026–present</div>
+    <ul>
+      <li>Co-leading a venture building digital products with social impact, including ImpactHive and the AegisPay cross-border payments concept.</li>
+    </ul>
+
+    <h2>Selected Projects</h2>
+    <h3>AI Voice-Based Email System for Visually Impaired People</h3>
+    <p>React, Flask, Gemini SDK, Docker. Fully voice-driven email: send, read and manage email by speech, with accessibility-first voice navigation, JWT authentication, SQLite storage, Docker Compose, and Pytest/Vitest validation.</p>
+    <h3>Smart School Management System</h3>
+    <p>Laravel, MySQL, Bootstrap, JavaScript. Centralised platform for student records, attendance, fees, reporting and communication.</p>
+    <h3>Hotel Booking Engine</h3>
+    <p>Laravel, PostgreSQL (Supabase), JavaScript. Reservation engine with collision detection to prevent double bookings, multi-step checkout, authentication/session state and dynamic search.</p>
+    <h3>African Investment Attractiveness Map</h3>
+    <p>PHP, Python, World Bank API, Plotly.js. Country-level investment scoring across all 54 African countries using five pillars and interactive multi-criteria analysis.</p>
+
+    <h2>Technical Skills</h2>
+    <p><strong>Web:</strong> HTML5, CSS3, JavaScript (ES6+), Bootstrap, React · <strong>Backend:</strong> Laravel (PHP), Flask (Python) · <strong>Databases:</strong> MySQL, PostgreSQL, SQLite, SQL · <strong>Languages:</strong> Python, PHP, JavaScript, Java, C, C++ · <strong>Tools:</strong> GitHub, Docker, Docker Compose</p>
+    <p><strong>Business knowledge:</strong> Financial Accounting &amp; Management, Strategic Management &amp; Entrepreneurship, Economics &amp; Business Operations</p>
+
+    <h2>Certifications &amp; Training</h2>
+    <ul>
+      <li>Cybersecurity Fundamentals — Saylor Academy</li>
+      <li>Web Development Certificate — Google Developer Groups</li>
+      <li>AI &amp; Machine Learning Certificate — Kaggle</li>
+      <li>Software development training — Fortis Green Renewables</li>
+      <li>Aspire Leaders Program — Cohort 4 (2026)</li>
+    </ul>
+
+    <h2>Leadership &amp; Volunteering</h2>
+    <ul>
+      <li><strong>GDG Kigali — Event Organizer:</strong> organised and supported 20+ tech events; supported DevFest with 500+ attendees, 10+ workshops and 6+ hackathons.</li>
+      <li><strong>MongoDB User Group Kigali — Community Lead:</strong> organising technical events, workshops and talks.</li>
+      <li><strong>TinyML Community — Program Planning &amp; Logistics Lead:</strong> led planning for 5+ workshops and 3+ hackathons.</li>
+      <li><strong>Global Impact Innovators — Managing Director:</strong> coordinating cross-functional teams and operational execution.</li>
+    </ul>
+
+    <h2>Languages</h2>
+    <p>English (fluent) · Kinyarwanda (fluent) · Swahili (fluent) · French (intermediate)</p>
+  </main>
+</div>
+</body>
+</html>
